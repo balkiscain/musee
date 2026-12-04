@@ -1,0 +1,292 @@
+{
+  "generation_standard": "Cinematic landscape composition, deep aubergine and dark violet atmosphere, purple and rose atmospheric lighting, subtle mint accents, photorealistic editorial museum photography for historical years, speculative concept art for future years, wide 16:10 landscape, high detail, no text, no dates, no logos and no watermark.",
+  "prompts": [
+    {
+      "year": 2006,
+      "title": "The Rise of Web Video",
+      "asset": "timeline-2006.svg",
+      "kind": "photorealistic historical archival scene",
+      "prompt": "Cinematic landscape composition, deep aubergine and dark violet atmosphere, purple and rose atmospheric lighting, subtle mint accents, photorealistic editorial museum photography for historical years, speculative concept art for future years, wide 16:10 landscape, high detail, no text, no dates, no logos and no watermark. Subject: YouTube and other video platforms turned everyday recording, distribution and broadcasting into a global connected experience."
+    },
+    {
+      "year": 2007,
+      "title": "The smartphone era",
+      "asset": "iphone.webp",
+      "kind": "photorealistic historical archival scene",
+      "prompt": "Cinematic landscape composition, deep aubergine and dark violet atmosphere, purple and rose atmospheric lighting, subtle mint accents, photorealistic editorial museum photography for historical years, speculative concept art for future years, wide 16:10 landscape, high detail, no text, no dates, no logos and no watermark. Subject: Apple introduced the first iPhone in January 2007, combining a phone, internet communicator and multi-touch interface in a pocket-sized device."
+    },
+    {
+      "year": 2008,
+      "title": "The Large Hadron Collider Starts",
+      "asset": "timeline-2008.svg",
+      "kind": "photorealistic historical archival scene",
+      "prompt": "Cinematic landscape composition, deep aubergine and dark violet atmosphere, purple and rose atmospheric lighting, subtle mint accents, photorealistic editorial museum photography for historical years, speculative concept art for future years, wide 16:10 landscape, high detail, no text, no dates, no logos and no watermark. Subject: In 2008, CERN's Large Hadron Collider began operating as the world's largest and highest-energy particle accelerator."
+    },
+    {
+      "year": 2009,
+      "title": "The Bitcoin Network Begins",
+      "asset": "timeline-2009.svg",
+      "kind": "photorealistic historical archival scene",
+      "prompt": "Cinematic landscape composition, deep aubergine and dark violet atmosphere, purple and rose atmospheric lighting, subtle mint accents, photorealistic editorial museum photography for historical years, speculative concept art for future years, wide 16:10 landscape, high detail, no text, no dates, no logos and no watermark. Subject: The Bitcoin network began in January 2009 with its first block, introducing a peer-to-peer digital ledger with no central administrator."
+    },
+    {
+      "year": 2010,
+      "title": "Tablet Computing Goes Mainstream",
+      "asset": "timeline-2010.svg",
+      "kind": "photorealistic historical archival scene",
+      "prompt": "Cinematic landscape composition, deep aubergine and dark violet atmosphere, purple and rose atmospheric lighting, subtle mint accents, photorealistic editorial museum photography for historical years, speculative concept art for future years, wide 16:10 landscape, high detail, no text, no dates, no logos and no watermark. Subject: In 2010, touchscreen tablets accelerated a shift toward direct-manipulation computing, bringing apps and media into portable, always-connected devices."
+    },
+    {
+      "year": 2011,
+      "title": "Fukushima Renews Nuclear Safety Debate",
+      "asset": "timeline-2011.svg",
+      "kind": "photorealistic historical archival scene",
+      "prompt": "Cinematic landscape composition, deep aubergine and dark violet atmosphere, purple and rose atmospheric lighting, subtle mint accents, photorealistic editorial museum photography for historical years, speculative concept art for future years, wide 16:10 landscape, high detail, no text, no dates, no logos and no watermark. Subject: The 11 March 2011 accident at the Fukushima Daiichi plant followed a major earthquake and tsunami and prompted worldwide reassessment of nuclear resilience."
+    },
+    {
+      "year": 2012,
+      "title": "CRISPR-Cas9 gene editing",
+      "asset": "crispr.webp",
+      "kind": "photorealistic historical archival scene",
+      "prompt": "Cinematic landscape composition, deep aubergine and dark violet atmosphere, purple and rose atmospheric lighting, subtle mint accents, photorealistic editorial museum photography for historical years, speculative concept art for future years, wide 16:10 landscape, high detail, no text, no dates, no logos and no watermark. Subject: In 2012, researchers showed CRISPR-Cas9 could be programmed to cut chosen DNA sequences, establishing a flexible genome-editing method."
+    },
+    {
+      "year": 2013,
+      "title": "The Human Microbiome Comes into View",
+      "asset": "timeline-2013.svg",
+      "kind": "photorealistic historical archival scene",
+      "prompt": "Cinematic landscape composition, deep aubergine and dark violet atmosphere, purple and rose atmospheric lighting, subtle mint accents, photorealistic editorial museum photography for historical years, speculative concept art for future years, wide 16:10 landscape, high detail, no text, no dates, no logos and no watermark. Subject: Large-scale microbiome projects in 2013 accelerated mapping of microbial communities associated with human health and disease."
+    },
+    {
+      "year": 2014,
+      "title": "A violin made by 3D printing",
+      "asset": "printed-violin.webp",
+      "kind": "photorealistic historical archival scene",
+      "prompt": "Cinematic landscape composition, deep aubergine and dark violet atmosphere, purple and rose atmospheric lighting, subtle mint accents, photorealistic editorial museum photography for historical years, speculative concept art for future years, wide 16:10 landscape, high detail, no text, no dates, no logos and no watermark. Subject: By the mid-2010s, makers and musicians were using additive manufacturing to build playable instrument bodies and experiment with new shapes."
+    },
+    {
+      "year": 2015,
+      "title": "The Paris Agreement",
+      "asset": "paris-agreement.webp",
+      "kind": "photorealistic historical archival scene",
+      "prompt": "Cinematic landscape composition, deep aubergine and dark violet atmosphere, purple and rose atmospheric lighting, subtle mint accents, photorealistic editorial museum photography for historical years, speculative concept art for future years, wide 16:10 landscape, high detail, no text, no dates, no logos and no watermark. Subject: Adopted by 196 parties at COP21 on 12 December 2015, the Paris Agreement established a shared framework to hold warming well below 2°C and pursue efforts to limit it to 1.5°C."
+    },
+    {
+      "year": 2016,
+      "title": "Great Barrier Reef bleaching",
+      "asset": "reef-bleaching.webp",
+      "kind": "photorealistic historical archival scene",
+      "prompt": "Cinematic landscape composition, deep aubergine and dark violet atmosphere, purple and rose atmospheric lighting, subtle mint accents, photorealistic editorial museum photography for historical years, speculative concept art for future years, wide 16:10 landscape, high detail, no text, no dates, no logos and no watermark. Subject: A severe marine heatwave caused mass bleaching across the Great Barrier Reef in 2016, documenting how warming oceans can disrupt coral ecosystems."
+    },
+    {
+      "year": 2017,
+      "title": "CAR T-cell cancer therapy",
+      "asset": "car-t.webp",
+      "kind": "photorealistic historical archival scene",
+      "prompt": "Cinematic landscape composition, deep aubergine and dark violet atmosphere, purple and rose atmospheric lighting, subtle mint accents, photorealistic editorial museum photography for historical years, speculative concept art for future years, wide 16:10 landscape, high detail, no text, no dates, no logos and no watermark. Subject: In 2017, the US FDA approved tisagenlecleucel, the first gene-modified CAR T-cell therapy, for certain young patients with acute lymphoblastic leukemia."
+    },
+    {
+      "year": 2018,
+      "title": "Portrait of Edmond de Belamy",
+      "asset": "belamy.webp",
+      "kind": "photorealistic historical archival scene",
+      "prompt": "Cinematic landscape composition, deep aubergine and dark violet atmosphere, purple and rose atmospheric lighting, subtle mint accents, photorealistic editorial museum photography for historical years, speculative concept art for future years, wide 16:10 landscape, high detail, no text, no dates, no logos and no watermark. Subject: In 2018, the collective Obvious presented a GAN-generated portrait at Christie's, where it sold at auction and prompted debate about authorship."
+    },
+    {
+      "year": 2019,
+      "title": "First black-hole image",
+      "asset": "black-hole.webp",
+      "kind": "photorealistic historical archival scene",
+      "prompt": "Cinematic landscape composition, deep aubergine and dark violet atmosphere, purple and rose atmospheric lighting, subtle mint accents, photorealistic editorial museum photography for historical years, speculative concept art for future years, wide 16:10 landscape, high detail, no text, no dates, no logos and no watermark. Subject: The Event Horizon Telescope collaboration published the first image of a black hole's shadow in galaxy M87 on 10 April 2019, combining observations from a planet-scale radio telescope array."
+    },
+    {
+      "year": 2020,
+      "title": "mRNA vaccines",
+      "asset": "mrna-vaccine.webp",
+      "kind": "photorealistic historical archival scene",
+      "prompt": "Cinematic landscape composition, deep aubergine and dark violet atmosphere, purple and rose atmospheric lighting, subtle mint accents, photorealistic editorial museum photography for historical years, speculative concept art for future years, wide 16:10 landscape, high detail, no text, no dates, no logos and no watermark. Subject: The first COVID-19 mRNA vaccines received emergency authorization in 2020 after clinical trials, applying decades of mRNA research to a global health emergency."
+    },
+    {
+      "year": 2021,
+      "title": "Perseverance lands on Mars",
+      "asset": "perseverance.webp",
+      "kind": "photorealistic historical archival scene",
+      "prompt": "Cinematic landscape composition, deep aubergine and dark violet atmosphere, purple and rose atmospheric lighting, subtle mint accents, photorealistic editorial museum photography for historical years, speculative concept art for future years, wide 16:10 landscape, high detail, no text, no dates, no logos and no watermark. Subject: NASA's Perseverance rover landed in Jezero Crater on 18 February 2021 to study ancient habitability and collect rock samples for possible return to Earth."
+    },
+    {
+      "year": 2022,
+      "title": "James Webb Space Telescope",
+      "asset": "jwst.webp",
+      "kind": "photorealistic historical archival scene",
+      "prompt": "Cinematic landscape composition, deep aubergine and dark violet atmosphere, purple and rose atmospheric lighting, subtle mint accents, photorealistic editorial museum photography for historical years, speculative concept art for future years, wide 16:10 landscape, high detail, no text, no dates, no logos and no watermark. Subject: NASA, ESA and CSA released Webb's first full-colour science images in July 2022, including the deep field of galaxy cluster SMACS 0723."
+    },
+    {
+      "year": 2023,
+      "title": "First CRISPR-based medicine",
+      "asset": "casgevy.webp",
+      "kind": "photorealistic historical archival scene",
+      "prompt": "Cinematic landscape composition, deep aubergine and dark violet atmosphere, purple and rose atmospheric lighting, subtle mint accents, photorealistic editorial museum photography for historical years, speculative concept art for future years, wide 16:10 landscape, high detail, no text, no dates, no logos and no watermark. Subject: The CDC micrograph shows a sickle-shaped red blood cell among normal cells. In 2023, the UK and US authorized Casgevy, the first approved CRISPR-based medicine, for sickle cell disease."
+    },
+    {
+      "year": 2024,
+      "title": "Generative AI Moves into Daily Work",
+      "asset": "timeline-2024.svg",
+      "kind": "photorealistic historical archival scene",
+      "prompt": "Cinematic landscape composition, deep aubergine and dark violet atmosphere, purple and rose atmospheric lighting, subtle mint accents, photorealistic editorial museum photography for historical years, speculative concept art for future years, wide 16:10 landscape, high detail, no text, no dates, no logos and no watermark. Subject: Generative systems became widely embedded in writing, coding, research, design and customer-service tools during 2024."
+    },
+    {
+      "year": 2025,
+      "title": "Renewables and AI Reshape Infrastructure",
+      "asset": "timeline-2025.svg",
+      "kind": "photorealistic historical archival scene",
+      "prompt": "Cinematic landscape composition, deep aubergine and dark violet atmosphere, purple and rose atmospheric lighting, subtle mint accents, photorealistic editorial museum photography for historical years, speculative concept art for future years, wide 16:10 landscape, high detail, no text, no dates, no logos and no watermark. Subject: By 2025, renewable generation and data-center demand increasingly shaped planning for electricity grids, storage and sustainable computing."
+    },
+    {
+      "year": 2026,
+      "title": "The First Global Heat Ledger",
+      "asset": "timeline-2026.svg",
+      "kind": "speculative future concept art",
+      "prompt": "Cinematic landscape composition, deep aubergine and dark violet atmosphere, purple and rose atmospheric lighting, subtle mint accents, photorealistic editorial museum photography for historical years, speculative concept art for future years, wide 16:10 landscape, high detail, no text, no dates, no logos and no watermark. Subject: A shared public ledger combines satellite measurements, local sensors and community reports to track heat exposure and adaptation progress."
+    },
+    {
+      "year": 2027,
+      "title": "A Universal Prevention Passport",
+      "asset": "timeline-2027.svg",
+      "kind": "speculative future concept art",
+      "prompt": "Cinematic landscape composition, deep aubergine and dark violet atmosphere, purple and rose atmospheric lighting, subtle mint accents, photorealistic editorial museum photography for historical years, speculative concept art for future years, wide 16:10 landscape, high detail, no text, no dates, no logos and no watermark. Subject: Portable health records integrate vaccination, screening and environmental exposure while preserving individual control."
+    },
+    {
+      "year": 2028,
+      "title": "AI Systems Learn to Cite themselves",
+      "asset": "timeline-2028.svg",
+      "kind": "speculative future concept art",
+      "prompt": "Cinematic landscape composition, deep aubergine and dark violet atmosphere, purple and rose atmospheric lighting, subtle mint accents, photorealistic editorial museum photography for historical years, speculative concept art for future years, wide 16:10 landscape, high detail, no text, no dates, no logos and no watermark. Subject: Major AI platforms expose verifiable evidence chains and uncertainty levels for every consequential answer."
+    },
+    {
+      "year": 2029,
+      "title": "The Moon's Quiet Research Network",
+      "asset": "timeline-2029.svg",
+      "kind": "speculative future concept art",
+      "prompt": "Cinematic landscape composition, deep aubergine and dark violet atmosphere, purple and rose atmospheric lighting, subtle mint accents, photorealistic editorial museum photography for historical years, speculative concept art for future years, wide 16:10 landscape, high detail, no text, no dates, no logos and no watermark. Subject: A cooperative lunar relay links robotic observatories, prospecting missions and scientific laboratories."
+    },
+    {
+      "year": 2030,
+      "title": "Neighborhoods of Fifteen Minutes",
+      "asset": "timeline-2030.svg",
+      "kind": "speculative future concept art",
+      "prompt": "Cinematic landscape composition, deep aubergine and dark violet atmosphere, purple and rose atmospheric lighting, subtle mint accents, photorealistic editorial museum photography for historical years, speculative concept art for future years, wide 16:10 landscape, high detail, no text, no dates, no logos and no watermark. Subject: Cities expand local work, care, food and recreation networks to reduce routine dependence on long-distance travel."
+    },
+    {
+      "year": 2031,
+      "title": "Living Archives Become Performances",
+      "asset": "timeline-2031.svg",
+      "kind": "speculative future concept art",
+      "prompt": "Cinematic landscape composition, deep aubergine and dark violet atmosphere, purple and rose atmospheric lighting, subtle mint accents, photorealistic editorial museum photography for historical years, speculative concept art for future years, wide 16:10 landscape, high detail, no text, no dates, no logos and no watermark. Subject: Museums combine restored media, audience memory and generative interpretation to present history as evolving narrative."
+    },
+    {
+      "year": 2032,
+      "title": "Ocean Windbelt Restoration",
+      "asset": "timeline-2032.svg",
+      "kind": "speculative future concept art",
+      "prompt": "Cinematic landscape composition, deep aubergine and dark violet atmosphere, purple and rose atmospheric lighting, subtle mint accents, photorealistic editorial museum photography for historical years, speculative concept art for future years, wide 16:10 landscape, high detail, no text, no dates, no logos and no watermark. Subject: Floating wind fields are paired with coral nurseries and migrating protected zones across the open ocean."
+    },
+    {
+      "year": 2033,
+      "title": "The First Longevity Clinics",
+      "asset": "timeline-2033.svg",
+      "kind": "speculative future concept art",
+      "prompt": "Cinematic landscape composition, deep aubergine and dark violet atmosphere, purple and rose atmospheric lighting, subtle mint accents, photorealistic editorial museum photography for historical years, speculative concept art for future years, wide 16:10 landscape, high detail, no text, no dates, no logos and no watermark. Subject: Clinics coordinate metabolic, genomic and environmental measures to prevent disease decades before symptoms."
+    },
+    {
+      "year": 2034,
+      "title": "Personal AI Agents Earn Boundaries",
+      "asset": "timeline-2034.svg",
+      "kind": "speculative future concept art",
+      "prompt": "Cinematic landscape composition, deep aubergine and dark violet atmosphere, purple and rose atmospheric lighting, subtle mint accents, photorealistic editorial museum photography for historical years, speculative concept art for future years, wide 16:10 landscape, high detail, no text, no dates, no logos and no watermark. Subject: Auditable agents manage schedules and services with limited permissions and visible human override."
+    },
+    {
+      "year": 2035,
+      "title": "A Telescope on the Far Side",
+      "asset": "timeline-2035.svg",
+      "kind": "speculative future concept art",
+      "prompt": "Cinematic landscape composition, deep aubergine and dark violet atmosphere, purple and rose atmospheric lighting, subtle mint accents, photorealistic editorial museum photography for historical years, speculative concept art for future years, wide 16:10 landscape, high detail, no text, no dates, no logos and no watermark. Subject: A permanent radio observatory on the lunar far side listens beyond terrestrial interference."
+    },
+    {
+      "year": 2036,
+      "title": "The Modular Circular City",
+      "asset": "timeline-2036.svg",
+      "kind": "speculative future concept art",
+      "prompt": "Cinematic landscape composition, deep aubergine and dark violet atmosphere, purple and rose atmospheric lighting, subtle mint accents, photorealistic editorial museum photography for historical years, speculative concept art for future years, wide 16:10 landscape, high detail, no text, no dates, no logos and no watermark. Subject: Buildings reuse standardized components that can be repaired, moved or returned to the material system."
+    },
+    {
+      "year": 2037,
+      "title": "Generative Artists Use Authored Models",
+      "asset": "timeline-2037.svg",
+      "kind": "speculative future concept art",
+      "prompt": "Cinematic landscape composition, deep aubergine and dark violet atmosphere, purple and rose atmospheric lighting, subtle mint accents, photorealistic editorial museum photography for historical years, speculative concept art for future years, wide 16:10 landscape, high detail, no text, no dates, no logos and no watermark. Subject: Creators train transparent, consent-based models that preserve the provenance of every artistic influence."
+    },
+    {
+      "year": 2038,
+      "title": "Antarctica's Protected Data Ring",
+      "asset": "timeline-2038.svg",
+      "kind": "speculative future concept art",
+      "prompt": "Cinematic landscape composition, deep aubergine and dark violet atmosphere, purple and rose atmospheric lighting, subtle mint accents, photorealistic editorial museum photography for historical years, speculative concept art for future years, wide 16:10 landscape, high detail, no text, no dates, no logos and no watermark. Subject: An international sensor ring monitors ice, atmosphere and ocean while preserving sensitive environmental areas."
+    },
+    {
+      "year": 2039,
+      "title": "Adaptive Hospitals Without Waiting Rooms",
+      "asset": "timeline-2039.svg",
+      "kind": "speculative future concept art",
+      "prompt": "Cinematic landscape composition, deep aubergine and dark violet atmosphere, purple and rose atmospheric lighting, subtle mint accents, photorealistic editorial museum photography for historical years, speculative concept art for future years, wide 16:10 landscape, high detail, no text, no dates, no logos and no watermark. Subject: Care is routed between homes, neighborhood clinics and hospitals using real-time clinical need."
+    },
+    {
+      "year": 2040,
+      "title": "The Planetary Software Commons",
+      "asset": "timeline-2040.svg",
+      "kind": "speculative future concept art",
+      "prompt": "Cinematic landscape composition, deep aubergine and dark violet atmosphere, purple and rose atmospheric lighting, subtle mint accents, photorealistic editorial museum photography for historical years, speculative concept art for future years, wide 16:10 landscape, high detail, no text, no dates, no logos and no watermark. Subject: Critical civic software becomes openly maintained and independently audited across borders."
+    },
+    {
+      "year": 2041,
+      "title": "Mars Sample Return Arrives",
+      "asset": "timeline-2041.svg",
+      "kind": "speculative future concept art",
+      "prompt": "Cinematic landscape composition, deep aubergine and dark violet atmosphere, purple and rose atmospheric lighting, subtle mint accents, photorealistic editorial museum photography for historical years, speculative concept art for future years, wide 16:10 landscape, high detail, no text, no dates, no logos and no watermark. Subject: The first diverse cache of Mars samples reaches an international containment laboratory for decades of study."
+    },
+    {
+      "year": 2042,
+      "title": "Work Becomes Life-Seasonal",
+      "asset": "timeline-2042.svg",
+      "kind": "speculative future concept art",
+      "prompt": "Cinematic landscape composition, deep aubergine and dark violet atmosphere, purple and rose atmospheric lighting, subtle mint accents, photorealistic editorial museum photography for historical years, speculative concept art for future years, wide 16:10 landscape, high detail, no text, no dates, no logos and no watermark. Subject: People move between paid work, learning, care and restoration using portable social benefits."
+    },
+    {
+      "year": 2043,
+      "title": "A Museum for Every Memory",
+      "asset": "timeline-2043.svg",
+      "kind": "speculative future concept art",
+      "prompt": "Cinematic landscape composition, deep aubergine and dark violet atmosphere, purple and rose atmospheric lighting, subtle mint accents, photorealistic editorial museum photography for historical years, speculative concept art for future years, wide 16:10 landscape, high detail, no text, no dates, no logos and no watermark. Subject: Human-curated public archives link family, local and planetary histories in responsible, consent-based spaces."
+    },
+    {
+      "year": 2044,
+      "title": "The Sky Dimming Treaty",
+      "asset": "timeline-2044.svg",
+      "kind": "speculative future concept art",
+      "prompt": "Cinematic landscape composition, deep aubergine and dark violet atmosphere, purple and rose atmospheric lighting, subtle mint accents, photorealistic editorial museum photography for historical years, speculative concept art for future years, wide 16:10 landscape, high detail, no text, no dates, no logos and no watermark. Subject: Governments reject unilateral climate intervention and establish a transparent global research framework."
+    },
+    {
+      "year": 2045,
+      "title": "Europa's Silent Probe",
+      "asset": "timeline-2045.svg",
+      "kind": "speculative future concept art",
+      "prompt": "Cinematic landscape composition, deep aubergine and dark violet atmosphere, purple and rose atmospheric lighting, subtle mint accents, photorealistic editorial museum photography for historical years, speculative concept art for future years, wide 16:10 landscape, high detail, no text, no dates, no logos and no watermark. Subject: A remote explorer maps the chemistry beneath Europa's ice without contaminating its hidden ocean."
+    },
+    {
+      "year": 2046,
+      "title": "Museum 2046 Opens a Living Timeline",
+      "asset": "timeline-2046.svg",
+      "kind": "speculative future concept art",
+      "prompt": "Cinematic landscape composition, deep aubergine and dark violet atmosphere, purple and rose atmospheric lighting, subtle mint accents, photorealistic editorial museum photography for historical years, speculative concept art for future years, wide 16:10 landscape, high detail, no text, no dates, no logos and no watermark. Subject: The completed archive allows visitors to move between historical fact, cultural memory and plausible futures."
+    }
+  ]
+}
